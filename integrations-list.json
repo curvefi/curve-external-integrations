@@ -558,4 +558,12 @@
   "twitterUrl": "https://x.com/yRiskLabs",
   "tags": ["learningData"],
   "networks":  ["ethereum"]
+},{
+  "name": "Bitpont",
+  "description": "Deposit into supported Curve StableSwap-NG pools on Ethereum and withdraw proportionally or in a single token.",
+  "imageId": "bitpont.png",
+  "appUrl": "https://www.bitpont.com/liquidity/pools/",
+  "twitterUrl": "https://x.com/bitpont",
+  "tags": ["defi"],
+  "networks": ["ethereum"]
 }]
